@@ -1,1 +1,1 @@
-mame2003_plus https://github.com/libretro/mame2003-plus-libretro/archive/2a60eda71ae0fea543a76a43b5d58086a5485256.tar.gz
+mame2003_plus https://github.com/libretro/mame2003-plus-libretro/archive/db0aa6f96fb3b32ae577918cddfaacc74434f2f2.tar.gz
